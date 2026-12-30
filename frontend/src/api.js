@@ -1,4 +1,4 @@
-const BASE='http://localhost:8080/api'
+const BASE = 'https://smart-inventory-system-production-d971eb77.up.railway.app/api'
 async function request(path, options={}) {
  const res=await fetch(BASE+path,{headers:{'Content-Type':'application/json'},...options})
  const data=res.status===204?null:await res.json().catch(()=>null)
